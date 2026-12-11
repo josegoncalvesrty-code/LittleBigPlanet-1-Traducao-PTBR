@@ -1,0 +1,37 @@
+# LittleBigPlanet 1 — Tradução PT-BR (PS3)
+
+Tradução de fã dos textos de **LittleBigPlanet 1** para português brasileiro, feita para jogar no **RPCS3**.
+
+O jogo original só tem português de Portugal. Esta tradução adapta os textos para o português do Brasil: menus, tutoriais, descrições de itens e materiais e os textos de DLC da atualização do jogo.
+
+A narração (voz) continua a original em português de Portugal — só os textos escritos foram adaptados.
+
+## Versão do jogo
+
+- **LittleBigPlanet Game of the Year Edition europeia (BCES00611)**, com a **atualização do jogo instalada** (é ela que traz o arquivo de DLC traduzido).
+- Testada no **RPCS3**, com o idioma do console em português.
+
+Não foi testada em PS3 real nem em outras versões do jogo.
+
+## Download
+
+- **GitHub (release v1.0):** https://github.com/josegoncalvesrty-code/LittleBigPlanet-1-Traducao-PTBR/releases/tag/v1.0
+  Baixe os dois arquivos (`01-PS3_GAME.zip` e `02-dev_hdd0.zip`) e extraia os dois na mesma pasta.
+- **Google Drive:** https://drive.google.com/drive/folders/1RTsrXS1p_O2HWT-WXD088nZXmS5IddiX
+
+## Instalação (resumo)
+
+Antes de começar, guarde cópias dos arquivos originais que serão substituídos (`data.farc`, `patch7.farc` e `output/brg_patch.map`). Se quiser desfazer, é só colocar os originais de volta.
+
+1. **Pasta do jogo (o "disco"):** copie a pasta `PS3_GAME` do pacote por cima da pasta `PS3_GAME` do seu jogo, substituindo o arquivo quando o Windows perguntar.
+2. **Pasta do RPCS3:** copie a pasta `dev_hdd0` do pacote por cima da pasta `dev_hdd0` do seu RPCS3, substituindo os arquivos quando o Windows perguntar.
+3. **Apague a pasta `dl`** que fica em `dev_hdd0\game\BCES00611\USRDIR\output\dl`. É só um cache; o jogo recria sozinho na próxima abertura. Sem apagar, o jogo pode continuar mostrando o texto antigo.
+
+Pronto. Abra o jogo com o idioma do console em português e jogue.
+
+Se o jogo travar ou voltar ao texto antigo, confira se copiou as duas pastas e se apagou a pasta `dl`.
+
+## Avisos
+
+- Este pacote **não contém o jogo**. Você precisa da sua própria cópia.
+- Tradução feita por fã, sem afiliação com a Sony ou a Media Molecule.
