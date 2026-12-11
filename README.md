@@ -18,6 +18,8 @@ Não foi testada em PS3 real nem em outras versões do jogo.
 - **GitHub (release v1.0):** https://github.com/josegoncalvesrty-code/LittleBigPlanet-1-Traducao-PTBR/releases/tag/v1.0
   Baixe os dois arquivos (`01-PS3_GAME.zip` e `02-dev_hdd0.zip`) e extraia os dois na mesma pasta.
 - **Google Drive:** https://drive.google.com/drive/folders/1RTsrXS1p_O2HWT-WXD088nZXmS5IddiX
+- **Internet Archive:** https://archive.org/details/littlebigplanet-1-traducao-ptbr
+  Baixe os dois arquivos (`01-PS3_GAME.zip` e `02-dev_hdd0.zip`) e extraia os dois na mesma pasta.
 
 ## Instalação (resumo)
 
