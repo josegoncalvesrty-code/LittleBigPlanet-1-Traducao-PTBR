@@ -4,7 +4,7 @@ Tradução de fã dos textos de **LittleBigPlanet 1** para português brasileiro
 
 O jogo original só tem português de Portugal. Esta tradução adapta os textos para o português do Brasil: menus, tutoriais, descrições de itens e materiais e os textos de DLC da atualização do jogo.
 
-A narração (voz) continua a original em português de Portugal — só os textos escritos foram adaptados.
+Na **v1.1**, você escolhe a voz da narração pelo idioma do console: inglês (Stephen Fry) ou português de Portugal, sempre com os textos em PT-BR. Na v1.0, a narração é só a de Portugal.
 
 ## Versão do jogo
 
@@ -15,7 +15,8 @@ Não foi testada em PS3 real nem em outras versões do jogo.
 
 ## Download
 
-- **GitHub (release v1.0):** https://github.com/josegoncalvesrty-code/LittleBigPlanet-1-Traducao-PTBR/releases/tag/v1.0
+- **GitHub (release v1.1, xdelta de 1,1 MB):** https://github.com/josegoncalvesrty-code/LittleBigPlanet-1-Traducao-PTBR/releases/tag/v1.1
+- **GitHub (release v1.0, arquivos completos):** https://github.com/josegoncalvesrty-code/LittleBigPlanet-1-Traducao-PTBR/releases/tag/v1.0
   Baixe os dois arquivos (`01-PS3_GAME.zip` e `02-dev_hdd0.zip`) e extraia os dois na mesma pasta.
 - **Google Drive:** https://drive.google.com/drive/folders/1RTsrXS1p_O2HWT-WXD088nZXmS5IddiX
 - **Internet Archive:** https://archive.org/details/littlebigplanet-1-traducao-ptbr
