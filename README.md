@@ -38,3 +38,12 @@ Se o jogo travar ou voltar ao texto antigo, confira se copiou as duas pastas e s
 
 - Este pacote **não contém o jogo**. Você precisa da sua própria cópia.
 - Tradução feita por fã, sem afiliação com a Sony ou a Media Molecule.
+
+## Não sabe instalar? Peça ajuda a uma IA
+
+Se você não tem costume com GitHub ou com instalar traduções, uma IA pode te guiar passo a passo. Copie o texto abaixo e cole numa IA (ChatGPT, Gemini, Muse etc.):
+
+```text
+Me ajuda a instalar a tradução PT-BR de LittleBigPlanet 1 deste projeto: https://github.com/josegoncalvesrty-code/LittleBigPlanet-1-Traducao-PTBR
+Explique em português simples, um passo de cada vez, e espere eu confirmar cada passo antes de passar pro próximo. Se eu mandar uma foto ou uma mensagem de erro, me diga o que fazer.
+```
